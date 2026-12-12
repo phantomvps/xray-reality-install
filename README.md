@@ -39,3 +39,8 @@ Tested on fresh Ubuntu 24.04 and Debian 12 servers (9 December 2026): install, a
 - More scripts: [server-install-scripts](https://github.com/phantomvps/server-install-scripts)
 
 Made by the [PhantomVPS](https://phantomvps.com/?ref=github) team. Works with any provider. Use it lawfully. MIT license.
+
+## Docs and mirrors
+
+- Docs: [Xray REALITY ready app docs](https://phantomvps.com/docs/app-xray-reality?ref=github)
+- Primary repository: [GitHub](https://github.com/phantomvps/xray-reality-install). Read-only mirror: [GitLab](https://gitlab.com/phantomvps/xray-reality-install), synced daily. Please open issues and pull requests on GitHub.
